@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="calculation/calculation.csproj" Id="caafa78c-c25a-4098-9489-73c1aabe27c0" />
+  <Project Path="kilometers/kilometers.csproj" Id="bac8b164-5a44-4575-b595-9e013aeb6c39" />
+  <Project Path="login/login.csproj" Id="889192ae-661f-4cb5-9c74-f238eeec3da5" />
+  <Project Path="triangle/triangle.csproj" Id="93e15b47-e11a-4118-ba78-da27176b4dbd" />
+</Solution>
